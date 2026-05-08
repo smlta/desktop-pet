@@ -1,0 +1,14 @@
+node_modules/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.log
+npm-debug.log*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "name": "desktop-pet-xiaohua",
+  "version": "0.1.0",
+  "description": "A Windows desktop pet inspired by the provided chibi reference.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "python desktop_pet.py",
+    "start:electron": "electron ."
+  },
+  "keywords": [
+    "desktop-pet",
+    "electron",
+    "windows"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^30.5.1"
+  }
+}
